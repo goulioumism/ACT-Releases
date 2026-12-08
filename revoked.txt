@@ -1,0 +1,3 @@
+# AssettoTools revoked licence keys.
+# One key ID per line (16 hexadecimal characters). Text after # is ignored.
+# Keys listed here stop working the next time AssettoTools starts online.
